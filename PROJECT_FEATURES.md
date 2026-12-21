@@ -1,12 +1,10 @@
-# \## Cashier Login
+\## Cashier Login
 
-# 
 
-# \- Developer: Arghya
 
-# \- Priority: High
+Description: Allows the Cashier to access the billing panel.
 
-# \- Description: Cashier can log in to access billing.
 
-# \- Acceptance Criteria: Cashier dashboard appears after successful login.
+
+Feature details: The Cashier enters login credentials and accesses the Cashier Dashboard after successful authentication.
 
