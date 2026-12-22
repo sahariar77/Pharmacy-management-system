@@ -1,4 +1,15 @@
 
+\## Cashier Login
+
+
+
+Description: Allows the Cashier to access the billing panel.
+
+
+
+Feature details: The Cashier enters login credentials and accesses the Cashier Dashboard after successful authentication.
+
+
 # \## Search Medicine
 
 
@@ -118,5 +129,6 @@ The system verifies the credentials.
 The customer homepage appears after successful login.
 
 Invalid credentials display an appropriate error message.# Implemented Features
+
 
 
